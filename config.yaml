@@ -1,0 +1,86 @@
+# zkA3 System Configuration
+
+system:
+  # Security parameter (minimum 80, recommended 128)
+  security_parameter: 128
+  
+  # Elliptic curve type for cryptographic operations
+  curve: "BN254"
+  
+  # Hash function for BaseID generation
+  hash_function: "mimc"
+
+# Storage configuration
+storage:
+  # Certificate storage path
+  certificate_store: "./data/certificates"
+  
+  # Audit logs path
+  audit_logs: "./data/audit.log"
+  
+  # Enable persistent storage
+  persistent: true
+
+# Performance configuration
+performance:
+  # Proof cache size (number of proofs to cache)
+  proof_cache_size: 1000
+  
+  # Number of worker threads for parallel operations
+  worker_threads: 4
+  
+  # Enable batch processing for proofs
+  batch_processing: true
+  
+  # Batch size for proof operations
+  batch_size: 10
+
+# Zero-knowledge proof configuration
+zkproof:
+  # Proof system type (groth16, plonk)
+  system: "groth16"
+  
+  # Circuit compilation cache
+  circuit_cache: "./cache/circuits"
+  
+  # Enable proof verification caching
+  verification_cache: true
+
+# Logging configuration
+logging:
+  # Log level (debug, info, warn, error)
+  level: "info"
+  
+  # Log output format (json, text)
+  format: "text"
+  
+  # Log file path (empty for stdout)
+  file: ""
+  
+  # Enable audit logging
+  audit_enabled: true
+
+# Network configuration (for future multi-node support)
+network:
+  # Listen address
+  listen_address: "localhost:8080"
+  
+  # Enable TLS
+  tls_enabled: false
+  
+  # TLS certificate path
+  tls_cert: ""
+  
+  # TLS private key path
+  tls_key: ""
+
+# Development configuration
+development:
+  # Enable debug mode
+  debug: false
+  
+  # Enable profiling
+  profiling: false
+  
+  # Profiling address
+  profiling_address: "localhost:6060"

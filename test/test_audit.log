@@ -1,0 +1,8 @@
+{"Timestamp":"2025-09-18T12:54:11.5281816+09:00","Activity":"Audit Started","UserID":"","AuditorID":"test_auditor_001","Success":true,"Details":"Audit operation initiated"}
+{"Timestamp":"2025-09-18T12:54:11.5293609+09:00","Activity":"Audit Token Decrypted","UserID":"integration_test_user_001","AuditorID":"","Success":true,"Details":"Audit token successfully decrypted"}
+{"Timestamp":"2025-09-18T12:54:11.5298844+09:00","Activity":"Original ID Queried","UserID":"integration_test_user_001","AuditorID":"","Success":true,"Details":"Original user ID successfully retrieved"}
+{"Timestamp":"2025-09-18T12:54:11.5298844+09:00","Activity":"Audit Completed","UserID":"integration_test_user_001","AuditorID":"test_auditor_001","Success":true,"Details":"Audit operation completed successfully"}
+{"Timestamp":"2025-09-18T12:59:58.9514378+09:00","Activity":"Audit Started","UserID":"","AuditorID":"test_auditor_001","Success":true,"Details":"Audit operation initiated"}
+{"Timestamp":"2025-09-18T12:59:58.9514378+09:00","Activity":"Audit Token Decrypted","UserID":"integration_test_user_001","AuditorID":"","Success":true,"Details":"Audit token successfully decrypted"}
+{"Timestamp":"2025-09-18T12:59:58.9524389+09:00","Activity":"Original ID Queried","UserID":"integration_test_user_001","AuditorID":"","Success":true,"Details":"Original user ID successfully retrieved"}
+{"Timestamp":"2025-09-18T12:59:58.9524389+09:00","Activity":"Audit Completed","UserID":"integration_test_user_001","AuditorID":"test_auditor_001","Success":true,"Details":"Audit operation completed successfully"}
